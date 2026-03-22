@@ -1,0 +1,3 @@
+<launch>
+    <node name="demo_exe_node" pkg="second_image" type="demo_exe.py" output="screen" />
+</launch>

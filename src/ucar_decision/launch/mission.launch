@@ -1,0 +1,3 @@
+<launch>
+  <node pkg="ucar_decision" type="integrated_mission" name="integrated_mission" output="screen" />
+</launch>
